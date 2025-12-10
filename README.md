@@ -2,9 +2,6 @@
 
 Modern, high-converting landing page built for **AutomatePro**, an enterprise-grade AI automation platform that helps businesses reduce costs, eliminate manual work, and scale intelligently.
 
-Live Demo → [https://automatepro.vercel.app](https://automatepro.vercel.app) *(replace with your actual URL)*
-
-![AutomatePro Hero Preview](https://res.cloudinary.com/your-cloud/image/upload/v1234567890/automatepro-hero.png)
 > Clean, animated, fully responsive landing page built with Next.js 14, Tailwind CSS v4.1, Framer Motion, and Lucide icons.
 
 ## Features
